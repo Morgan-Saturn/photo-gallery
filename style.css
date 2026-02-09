@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    background-image: url(assets/grass.jpg);
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    color:azure;
+}
+.part1{
+    font-family: "Comic Relief";
+    font-size: 48pt;
+    font-weight: bold;
+}
+.part2{
+    font-family: "Handlee";
+    font-size: 30pt;
+    text-decoration: underline;
+}
+.container{
+    width:100%;
+
+}
+.container .box{
+    width: 100%;
+    display:flex;
+    align-content: center;
+    padding:30px;
+}
+.container .box .column{
+    display:flex;
+    flex-direction: column;
+    width:33%;
+}
+img{
+    padding: 15px;
+    width:100%;
+}
+@media only screen and (max-width:769px){
+    .container .box{
+        flex-direction: column;
+    }
+    .container .box .column{
+        width: 100%;
+    }
+}
